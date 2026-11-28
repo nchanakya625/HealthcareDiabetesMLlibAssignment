@@ -1,0 +1,1 @@
+Download the full Pima Indians Diabetes CSV by running from the project root:\n.\\scripts\\download_dataset.ps1\n\nOriginal raw CSV URL: https://raw.githubusercontent.com/ibag422/Pima-Indians-Diabetes-Database/master/diabetes.csv\nThe dataset has 768 patient records and 9 columns (8 input features plus Outcome).\n
